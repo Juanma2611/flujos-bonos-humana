@@ -108,19 +108,21 @@ footer div{max-width:1500px;margin:0 auto;padding:12px 28px;display:flex;justify
 <div class="link plain"></div>
 <div class="split merge"><div class="branch azul"><div class="link tagged"><span class="tag">PRIMER MES</span></div><div class="node step"><span class="num">P1</span><span class="t">TI envía la base de renovaciones a Lealtad</span><span class="who">TI → Lealtad</span><span class="when">Por confirmar</span></div>
 <div class="link"></div>
-<div class="node step"><span class="num">P2</span><span class="t">Lealtad envía la base de renovaciones a BI</span><span class="who">Lealtad → BI</span><span class="when">Por confirmar</span></div><div class="tail"></div></div><div class="branch cel"><div class="link tagged"><span class="tag">DESDE EL SEGUNDO MES</span></div><div class="node step"><span class="num">S1</span><span class="t">TI envía la base de renovaciones a Lealtad</span><span class="who">TI → Lealtad</span><span class="when">Por confirmar</span></div>
+<div class="node step"><span class="num">P2</span><span class="t">Lealtad envía la base de renovaciones a BI</span><span class="who">Lealtad → BI</span><span class="when">Por confirmar</span></div>
 <div class="link"></div>
-<div class="node step"><span class="num">S2</span><span class="t">Lealtad agrega las exclusiones</span><span class="who">Lealtad</span><span class="when known">Quien recibió un bono no recibe otro en 6 meses</span></div>
+<div class="node step"><span class="num">P3</span><span class="t">BI unifica la base de renovaciones con la de resto de portafolio</span><span class="who">BI</span><span class="when">Por confirmar</span></div><div class="tail"></div></div><div class="branch cel"><div class="link tagged"><span class="tag">DESDE EL SEGUNDO MES</span></div><div class="node step"><span class="num">S1</span><span class="t">TI envía la base de renovaciones a Lealtad</span><span class="who">TI → Lealtad</span><span class="when">Por confirmar</span></div>
 <div class="link"></div>
-<div class="node step"><span class="num">S3</span><span class="t">Lealtad envía la base con exclusiones a BI</span><span class="who">Lealtad → BI</span><span class="when">Por confirmar</span></div><div class="tail"></div></div></div>
+<div class="node step"><span class="num">S2</span><span class="t">Lealtad arma una base de datos de los clientes con los bonos entregados</span><span class="who">Lealtad</span><span class="when">Por confirmar</span></div>
 <div class="link"></div>
-<div class="node step"><span class="num">8</span><span class="t">BI unifica la base de renovaciones con la de resto de portafolio</span><span class="who">BI</span><span class="when">Por confirmar</span></div>
+<div class="node step"><span class="num">S3</span><span class="t">Lealtad envía a BI la base de renovaciones y la de bonos entregados</span><span class="who">Lealtad → BI</span><span class="when">Por confirmar</span></div>
 <div class="link"></div>
-<div class="node step"><span class="num">9</span><span class="t">BI corre el modelo de asignación de bonos</span><span class="who">BI</span><span class="when known">Define a quién se asigna y el monto</span></div>
+<div class="node step"><span class="num">S4</span><span class="t">BI unifica la base de renovaciones, la de resto de portafolio y la de bonos entregados para hacer las exclusiones</span><span class="who">BI</span><span class="when known">Quien recibió un bono no recibe otro en 6 meses</span></div><div class="tail"></div></div></div>
 <div class="link"></div>
-<div class="node step"><span class="num">10</span><span class="t">BI envía la base final con los bonos asignados</span><span class="who">BI → Lealtad</span><span class="when">Por confirmar</span></div>
+<div class="node step"><span class="num">8</span><span class="t">BI corre el modelo de asignación de bonos</span><span class="who">BI</span><span class="when known">Define a quién se asigna y el monto</span></div>
+<div class="link"></div>
+<div class="node step"><span class="num">9</span><span class="t">BI envía la base final con los bonos asignados</span><span class="who">BI → Lealtad</span><span class="when">Por confirmar</span></div>
 <div class="link phase"><span class="ph"><b>FASE 3</b>Entrega del bono</span></div>
-<div class="node diamond"><span class="dnum">11</span><span>¿Quién entrega los bonos al cliente?</span></div>
+<div class="node diamond"><span class="dnum">10</span><span>¿Quién entrega los bonos al cliente?</span></div>
 <div class="link plain"></div>
 <div class="split merge"><div class="branch azul"><div class="link tagged"><span class="tag">OPCIÓN 1 · RECOMENDADA</span></div><div class="node step"><span class="num">A1</span><span class="t">Marketing entrega los bonos a Lealtad</span><span class="who">Marketing → Lealtad</span><span class="when">Por confirmar</span></div>
 <div class="link"></div>
@@ -134,11 +136,11 @@ footer div{max-width:1500px;margin:0 auto;padding:12px 28px;display:flex;justify
 <div class="link plain"></div>
 <div class="link phase"><span class="ph"><b>FASE 4</b>Seguimiento y uso del bono</span></div>
 <div class="link plain"></div>
-<div class="split"><div class="branch azul"><div class="link tagged"><span class="tag">MARKETING · CADA MES</span></div><div class="node step"><span class="num">12</span><span class="t">Se envía el reporte mensual de bonos a Marketing</span><span class="who">Lealtad → Marketing</span><span class="when known">Mensual</span></div>
+<div class="split"><div class="branch azul"><div class="link tagged"><span class="tag">MARKETING · CADA MES</span></div><div class="node step"><span class="num">11</span><span class="t">Se envía el reporte mensual de bonos a Marketing</span><span class="who">Lealtad → Marketing</span><span class="when known">Mensual</span></div>
 <div class="link"></div>
-<div class="node step"><span class="num">13</span><span class="t">Marketing analiza el rendimiento de cada bono</span><span class="who">Marketing</span><span class="when">% asignado y usado · aceptación y rechazo</span></div>
+<div class="node step"><span class="num">12</span><span class="t">Marketing analiza el rendimiento de cada bono</span><span class="who">Marketing</span><span class="when">% asignado y usado · aceptación y rechazo</span></div>
 <div class="link"></div>
-<div class="node step"><span class="num">14</span><span class="t">Marketing define estrategias y planifica la siguiente compra anticipada</span><span class="who">Marketing</span><span class="when">Con base en el reporte</span></div>
+<div class="node step"><span class="num">13</span><span class="t">Marketing define estrategias y planifica la siguiente compra anticipada</span><span class="who">Marketing</span><span class="when">Con base en el reporte</span></div>
 <div class="link"></div>
 <div class="node end loop" id="ciclo"><b>↺ El ciclo se repite</b><small>Vuelve al paso 1: compra anticipada</small></div></div><div class="branch cel"><div class="link tagged"><span class="tag">CLIENTE</span></div><div class="node step"><span class="num">C1</span><span class="t">El cliente recibe su bono y revisa las condiciones de uso</span><span class="who">Cliente</span><span class="when">Vigencia y comercios</span></div>
 <div class="link"></div>
@@ -149,13 +151,13 @@ footer div{max-width:1500px;margin:0 auto;padding:12px 28px;display:flex;justify
 <div class="split"><div class="branch azul"><div class="link tagged"><span class="tag">SÍ</span></div><div class="node step"><span class="num">C3</span><span class="t">Consume en uno de los establecimientos disponibles</span><span class="who">Cliente</span><span class="when">Dentro de la vigencia</span></div>
 <div class="link"></div>
 <div class="node end"><b>¡Listo!</b><small>Cliente retenido</small></div></div><div class="branch cel"><div class="link tagged"><span class="tag">NO · PROBLEMA O RECLAMO</span></div><div class="link phase"><span class="ph"><b>FASE 5</b>Atención de problemas y reclamos</span></div>
-<div class="node step"><span class="num">15</span><span class="t">El cliente contacta a Servicio al Cliente</span><span class="who">Cliente → CX</span><span class="when">Canales habituales de CX</span></div>
+<div class="node step"><span class="num">14</span><span class="t">El cliente contacta a Servicio al Cliente</span><span class="who">Cliente → CX</span><span class="when">Canales habituales de CX</span></div>
 <div class="link"></div>
-<div class="node step"><span class="num">16</span><span class="t">CX identifica el tipo de caso</span><span class="who">CX</span><span class="when">En el contacto</span></div>
+<div class="node step"><span class="num">15</span><span class="t">CX identifica el tipo de caso</span><span class="who">CX</span><span class="when">En el contacto</span></div>
 <div class="link"></div>
 <div class="node diamond"><span>¿Qué tipo de caso es?</span></div>
 <div class="link plain"></div>
-<div class="split"><div class="branch azul"><div class="link tagged"><span class="tag">PROBLEMA CON EL BONO</span></div><div class="node diamond"><span class="dnum">17</span><span>¿CX conoce la solución?</span></div>
+<div class="split"><div class="branch azul"><div class="link tagged"><span class="tag">PROBLEMA CON EL BONO</span></div><div class="node diamond"><span class="dnum">16</span><span>¿CX conoce la solución?</span></div>
 <div class="link plain"></div>
 <div class="split"><div class="branch azul"><div class="link tagged"><span class="tag">SÍ</span></div><div class="node step"><span class="t">CX da la solución en el mismo contacto</span><span class="who">CX</span><span class="when">Ver problemas comunes</span></div>
 <div class="link"></div>
@@ -167,9 +169,9 @@ footer div{max-width:1500px;margin:0 auto;padding:12px 28px;display:flex;justify
 <div class="link"></div>
 <div class="node step"><span class="t">CX informa al cliente y cierra el ticket</span><span class="who">CX</span></div>
 <div class="link"></div>
-<div class="node end"><b>¡Listo!</b><small>Ticket cerrado</small></div></div></div></div><div class="branch cel"><div class="link tagged"><span class="tag">RECLAMA UN BONO</span></div><div class="node diamond"><span class="dnum">18</span><span>¿Está en la base asignada por BI?</span></div>
+<div class="node end"><b>¡Listo!</b><small>Ticket cerrado</small></div></div></div></div><div class="branch cel"><div class="link tagged"><span class="tag">RECLAMA UN BONO</span></div><div class="node diamond"><span class="dnum">17</span><span>¿Está en la base asignada por BI?</span></div>
 <div class="link plain"></div>
-<div class="split"><div class="branch azul"><div class="link tagged"><span class="tag">SÍ</span></div><div class="node step"><span class="t">Se atiende como un problema con el bono</span><span class="who">CX · igual que el paso 17</span></div>
+<div class="split"><div class="branch azul"><div class="link tagged"><span class="tag">SÍ</span></div><div class="node step"><span class="t">Se atiende como un problema con el bono</span><span class="who">CX · igual que el paso 16</span></div>
 <div class="link"></div>
 <div class="node end"><b>¡Listo!</b><small>Caso resuelto</small></div></div><div class="branch cel"><div class="link tagged"><span class="tag">NO</span></div><div class="node step"><span class="t">CX le explica que no tiene un bono asignado</span><span class="who">CX, según el brief</span></div>
 <div class="link"></div>
